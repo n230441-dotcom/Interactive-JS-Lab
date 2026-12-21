@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    margin:0;
+}
+header {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color:black;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+nav a:hover {
+    color: yellow;
+}
+section {
+    background-color:black;
+    color:white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+h2 {
+    color: darkgreen;
+}
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+}
+
+.food {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background-color: #e8f5e9;
+    padding: 15px;
+    width: 180px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#cart {
+    padding: 10px;
+}
+
+footer {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
