@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
     <title>Campus Canteen</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 </head>
 <body>
-<header>
+<header id="vanta-bg">
     <h1>Campus Canteen</h1>
     <p>Welcome to our canteen</p>
 </header>
@@ -101,39 +103,39 @@
 </section>
 <section id="menu">
     <h2>Food Menu</h2>
-    <div class="food" style="color:green">
-        <div class="card">
-            <h3>Veg Fried Rice</h3>
-            <p>Price: ₹80</p>
-            <button class="addBtn" data-name="Veg Fried Rice" data-price="80">
+    <div class="food" style="color:white">
+        <div class="card" data-aos="fade-up" style="background-image:url('C:\\Users\\narayana\\Desktop\\starttupsite\\images\\Interactive-JS-Lab\\friedrice.jpg');background-size:cover">
+            <h3>Fried Rice</h3>
+            <p>Price:₹80</p>
+            <button class="hvr-grow "data-name="Fried Rice" data-price="80">
                 Add to Cart
             </button>
         </div>
-        <div class="card">
+        <div class="card" data-aos="fade-left" style="background-image:url('C:\\Users\\narayana\\Desktop\\starttupsite\\images\\Interactive-JS-Lab\\biryani.jpg');background-size:cover">
             <h3>Chicken Biryani</h3>
             <p>Price: ₹150</p>
-            <button class="addBtn" data-name="Chicken Biryani" data-price="150">
+            <button class="hvr-grow "data-name="Chicken Biryani" data-price="150">
                 Add to Cart
             </button>
         </div>
-        <div class="card">
+        <div class="card" data-aos="fade-left" style="background-image:url('C:\\Users\\narayana\\Desktop\\starttupsite\\images\\Interactive-JS-Lab\\masaladosa.jpg');background-size:cover">
             <h3>Masala Dosa</h3>
             <p>Price: ₹30</p>
-            <button class="addBtn" data-name="Masala Dosa" data-price="30">
+            <button class="hvr-grow "data-name="Masala Dosa" data-price="30">
                 Add to Cart
             </button>
         </div>
-        <div class="card">
+        <div class="card" data-aos="fade-left" style="background-image:url('C:\\Users\\narayana\\Desktop\\starttupsite\\images\\Interactive-JS-Lab\\chickendosa.webp');background-size:cover">
             <h3>chicken dosa</h3>
             <p>Price: ₹50</p>
-            <button class="addBtn" data-name="chicken dosa" data-price="50">
+            <button class="hvr-grow "data-name="chicken dosa" data-price="50">
                 Add to Cart
             </button>
         </div>
-        <div class="card">
-            <h3>banana Juice</h3>
+        <div class="card" data-aos="fade-left" style="background-image:url('C:\\Users\\narayana\\Desktop\\starttupsite\\images\\Interactive-JS-Lab\\bananajuice.webp');background-size:cover">
+            <h3 style="text-shadow: 2px 2px 4px green">banana Juice</h3>
             <p>Price: ₹40</p>
-            <button class="addBtn" data-name="Fresh Juice" data-price="40">
+            <button class="hvr-grow " data-name="Fresh Juice" data-price="40">
                 Add to Cart
             </button>
         </div>
@@ -144,12 +146,22 @@
     <h3 id="gst">GST: ₹0</h3>
     <h3 id="discount">Discount: ₹0</h3>
     <h2 id="final">Final Bill: ₹0</h2>
-    <button onclick="placeOrder()">
+    <button onclick="placeOrder()" class="hvr-pulse">
         Place Order
     </button>
 </section>
 <footer>
     <p>Campus Canteen Ordering System</p>
 </footer>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init()({
+        duration:1000,
+        once:true
+    });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
